@@ -1,7 +1,8 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.2
 Date: ????
-  Changes:
+  Bugfixes:
+    - Fixed that `sprites.rescale_prototype` and `sprites.get_rescaled_prototype` did not scale mining drill `shift_animation_waypoints`, resulting in drill animations that were not aligned to the sprites when scaled.
 ---------------------------------------------------------------------------------------------------
 Version: 0.3.1
 Date: 2026-11-09

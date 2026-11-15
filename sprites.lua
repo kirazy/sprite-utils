@@ -637,6 +637,9 @@ local scaled_fields = {
 	-- A `TurretSpecialEffect` holds only positions and distances.
 	["special_effect"] = true,
 
+	-- The waypoints of a mining drill are the positions along which the shift of its animation moves.
+	["shift_animation_waypoints"] = true,
+
 	-- Each of these fields holds an `AnimatedVector`, which holds only positions.
 	["preparing_muzzle_animation_shift"] = true,
 	["prepared_muzzle_animation_shift"] = true,
